@@ -1,1 +1,3 @@
-print("Hello World")print("Hello from feature")
+cat << 'EOF' > hello_world.py
+print("Hello world!")
+print("Hello from feature")
